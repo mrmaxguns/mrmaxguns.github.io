@@ -7,7 +7,7 @@ A curated collection of documents I made or have rights to. If you are looking
 for a certain topic, check out all the [tags associated with articles](/tags/).
 
 -   A wargame I made as a project for the LASA Red Cross Club in 2024 called
-    Code Red: Nuclear Nexus. [manual (pdf)](code-red-manual.pdf) /
+    Code Red: Nuclear Nexus: [manual (pdf)](code-red-manual.pdf) /
     [printable supplements](code-red-printables.pdf).
 -   A short lecture on binary data representation, bitwise operators, and bitboards
     ([html](bitwise-bitboards)/[pdf](bitwise-bitboards.pdf)). See the
@@ -15,3 +15,6 @@ for a certain topic, check out all the [tags associated with articles](/tags/).
 -   An architectural project for the Russian-Speaking School of Austin that I have
     been working on since 2021.
     [I wrote a detailed writeup that's accessible here](russian-architecture).
+-   An article I wrote about climate change as it affects droughts in Texas:
+    [article (pdf)](texas-droughts.pdf) /
+    [corresponding infographic (pdf)](a-dryer-decade-infographic.pdf)
