@@ -1,7 +1,7 @@
 baseURL = "https://mrmaxguns.com"
 locale = "en-us"
 title = "Maxim Rebguns"
-copyright = "Copyright Maxim Rebguns 2026. All rights reserved unless otherwise indicated."
+copyright = "Copyright Maxim Rebguns 2026. Content: All rights reserved unless otherwise indicated. Source (non-markdown website code): licensed under GNU AGPL V3."
 
 enableRobotsTXT = true
 enableGitInfo = true
