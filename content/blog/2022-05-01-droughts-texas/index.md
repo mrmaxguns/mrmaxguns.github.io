@@ -203,7 +203,7 @@ them.
 Tracy said.
 
 Additionally, using large amounts of water is expensive, meaning that most
-industries are naturally inclined to useless, explained Nielsen-Gammon.
+industries are naturally inclined to use less, explained Nielsen-Gammon.
 
 “Most industries try to be pretty water efficient because that’s a
 cost,” Nielsen-Gammon said.
