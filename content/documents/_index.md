@@ -16,5 +16,4 @@ for a certain topic, check out all the [tags associated with articles](/tags/).
     been working on since 2021.
     [I wrote a detailed writeup that's accessible here](russian-architecture).
 -   An article I wrote about climate change as it affects droughts in Texas:
-    [article (pdf)](texas-droughts.pdf) /
-    [corresponding infographic (pdf)](a-dryer-decade-infographic.pdf)
+    [article (pdf)](texas-droughts.pdf)
