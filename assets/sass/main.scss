@@ -1,4 +1,4 @@
-@import "reset.scss";
+@use "reset.scss" as *;
 
 $base-color: #cbb7f7;
 $text-color: #11114b;
