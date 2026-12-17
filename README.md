@@ -1,3 +1,3 @@
 # My Personal Website
 
-<https://mrmaxguns.github.io>
+<https://mrmaxguns.com>
