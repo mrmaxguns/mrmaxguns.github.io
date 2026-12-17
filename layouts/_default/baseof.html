@@ -2,14 +2,16 @@
 {{ .Content }}
 {{ else }}
 <!doctype html>
-<html lang="{{ or site.Language.LanguageCode }}" dir="{{ or site.Language.LanguageDirection `ltr` }}">
+<html lang="{{ or site.Language.Locale }}" dir="{{ or site.Language.Direction `ltr` }}">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ .Title }} | {{ .Site.Title }}</title>
 
   {{ $description := "The official website of Maxim Rebguns." }}
-  {{ if .Description }}{{ $description = .Description }}{{ else if .Summary }}{{ $description = .Summary }}{{ end }}
+  {{ if .Description }}{{ $description = .Description }}{{ else if .Summary }}{{ $description =
+  .Summary }}{{ end }}
 
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -22,33 +24,37 @@
   <meta property="og:title" content="{{ .Title }}">
   <meta property="og:url" content="{{ .Permalink }}">
   {{ with resources.Get "/card.png" }}
-    <meta property="og:image" content="{{ .Permalink }}">
-    <meta property="og:image:url" content="{{ .Permalink }}">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:image:width" content="{{ .Width }}">
-    <meta property="og:image:height" content="{{ .Height }}">
-    <meta property="og:image:alt" content="Blue text on a light purple background saying 'Maxim's Blog', above which is a dark purple geometric logo.">
+  <meta property="og:image" content="{{ .Permalink }}">
+  <meta property="og:image:url" content="{{ .Permalink }}">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="{{ .Width }}">
+  <meta property="og:image:height" content="{{ .Height }}">
+  <meta property="og:image:alt"
+    content="Blue text on a light purple background saying 'Maxim's Blog', above which is a dark purple geometric logo.">
   {{ end }}
   <meta name="twitter:card" content="{{ $description }}">
 
   {{ with .OutputFormats.Get "rss" -}}
-    {{ printf `<link rel=%q type=%q href=%q title=%q>` .Rel .MediaType.Type .Permalink site.Title | safeHTML }}
+  {{ printf `
+  <link rel=%q type=%q href=%q title=%q>` .Rel .MediaType.Type .Permalink site.Title | safeHTML }}
   {{ end }}
 
   {{ block "css" . }}
-  {{ $mainStyle := resources.Get "sass/main.scss" | css.Sass | resources.Minify | resources.Fingerprint }}
+  {{ $mainStyle := resources.Get "sass/main.scss" | css.Sass | resources.Minify |
+  resources.Fingerprint }}
   <link rel="stylesheet" href="{{ $mainStyle.Permalink }}">
   {{ end }}
 
   {{ if .Param "math" }}
-  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script id="MathJax-script" async
+    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
   <script>
     MathJax = {
       tex: {
         displayMath: [['\\[', '\\]'], ['$$', '$$']],
         inlineMath: [['\\(', '\\)']]
       },
-      loader:{
+      loader: {
         load: ['ui/safe']
       },
     };
@@ -57,20 +63,22 @@
 
   {{ block "head" . }}{{ end }}
 </head>
+
 <body>
   <div id="content">
     {{ block "header" . }}
-      <header>
-        {{ partial "nav.html" . }}
-      </header>
+    <header>
+      {{ partial "nav.html" . }}
+    </header>
     {{ end }}
     <main>
       {{ block "main" . }}{{ end }}
     </main>
     {{ block "footer" . }}
-      {{ partial "footer.html" . }}
+    {{ partial "footer.html" . }}
     {{ end }}
   </div>
 </body>
+
 </html>
 {{ end }}

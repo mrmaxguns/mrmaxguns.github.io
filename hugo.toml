@@ -1,7 +1,7 @@
 baseURL = "https://mrmaxguns.com"
-languageCode = "en-us"
+locale = "en-us"
 title = "Maxim Rebguns"
-copyright = "Copyright Maxim Rebguns 2024. All rights reserved unless otherwise indicated."
+copyright = "Copyright Maxim Rebguns 2026. All rights reserved unless otherwise indicated."
 
 enableRobotsTXT = true
 enableGitInfo = true
@@ -46,3 +46,6 @@ math = false # Set only on pages that require it
 
 [taxonomies]
 tag = 'tags'
+
+[security]
+  allowContent = ['text/markdown', 'text/html', 'text/asciidoc', 'text/org', 'text/pandoc', 'text/rst']
