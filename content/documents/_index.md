@@ -6,6 +6,9 @@ description = "A collection of documents I made or have rights to. Feel free to 
 A curated collection of documents I made or have rights to. If you are looking
 for a certain topic, check out all the [tags associated with articles](/tags/).
 
+-   A wargame I made as a project for the LASA Red Cross Club in 2024 called
+    Code Red: Nuclear Nexus. [manual (pdf)](code-red-manual.pdf) /
+    [printable supplements](code-red-printables.pdf).
 -   A short lecture on binary data representation, bitwise operators, and bitboards
     ([html](bitwise-bitboards)/[pdf](bitwise-bitboards.pdf)). See the
     [lecture handout here](bitwise-bitboards-handout.pdf).
