@@ -6,6 +6,8 @@ description = "A collection of documents I made or have rights to. Feel free to 
 A curated collection of documents I made or have rights to. If you are looking
 for a certain topic, check out all the [tags associated with articles](/tags/).
 
+-   ETC EOS cheat sheet I made for when I had to scramble to learn the console
+    for an event one time: [cheat sheet (pdf)](eos-cheatsheet.pdf)
 -   A wargame I made as a project for the LASA Red Cross Club in 2024 called
     Code Red: Nuclear Nexus: [manual (pdf)](code-red-manual.pdf) /
     [printable supplements](code-red-printables.pdf).
