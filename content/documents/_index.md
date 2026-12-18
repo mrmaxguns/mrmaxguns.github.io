@@ -10,10 +10,10 @@ for a certain topic, check out all the [tags associated with articles](/tags/).
     for an event one time: [cheat sheet (pdf)](eos-cheatsheet.pdf)
 -   A wargame I made as a project for the LASA Red Cross Club in 2024 called
     Code Red: Nuclear Nexus: [manual (pdf)](code-red-manual.pdf) /
-    [printable supplements](code-red-printables.pdf).
+    [printable supplements (pdf)](code-red-printables.pdf).
 -   A short lecture on binary data representation, bitwise operators, and bitboards
     ([html](bitwise-bitboards)/[pdf](bitwise-bitboards.pdf)). See the
-    [lecture handout here](bitwise-bitboards-handout.pdf).
+    [lecture handout here (pdf)](bitwise-bitboards-handout.pdf).
 -   An architectural project for the Russian-Speaking School of Austin that I have
     been working on since 2021.
     [I wrote a detailed writeup that's accessible here](russian-architecture).
